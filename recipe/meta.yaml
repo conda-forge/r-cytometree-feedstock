@@ -3,7 +3,7 @@
 
 package:
   name: r-cytometree
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 415191be36e3d4cef5e0584645f80d2e17d06a969fa7dfa41af8cb059f84e50f
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
